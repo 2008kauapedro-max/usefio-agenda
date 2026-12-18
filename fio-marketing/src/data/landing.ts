@@ -25,6 +25,7 @@ type Copy = {
   supportEmail: string;
   madeIn: string;
   openApp: string;
+  swipePlans: string;
 };
 
 const pt: Copy = {
@@ -62,6 +63,7 @@ const pt: Copy = {
   supportEmail: "E-mail de suporte",
   madeIn: "Feito no Brasil",
   openApp: "Acessar o FIO",
+  swipePlans: "Arraste para o lado para ver os outros planos →",
 };
 
 const en: Copy = {
@@ -99,6 +101,7 @@ const en: Copy = {
   supportEmail: "Support email",
   madeIn: "Made in Brazil",
   openApp: "Open FIO",
+  swipePlans: "Swipe to see the other plans →",
 };
 
 const es: Copy = {
@@ -136,6 +139,7 @@ const es: Copy = {
   supportEmail: "Correo de soporte",
   madeIn: "Hecho en Brasil",
   openApp: "Entrar a FIO",
+  swipePlans: "Desliza para ver los otros planes →",
 };
 
 const fr: Copy = {
@@ -173,6 +177,7 @@ const fr: Copy = {
   supportEmail: "E-mail du support",
   madeIn: "Fait au Brésil",
   openApp: "Accéder à FIO",
+  swipePlans: "Faites glisser pour voir les autres offres →",
 };
 
 const de: Copy = {
@@ -210,6 +215,7 @@ const de: Copy = {
   supportEmail: "Support-E-Mail",
   madeIn: "Made in Brazil",
   openApp: "FIO öffnen",
+  swipePlans: "Wische, um die anderen Tarife zu sehen →",
 };
 
 const it: Copy = {
@@ -247,6 +253,7 @@ const it: Copy = {
   supportEmail: "E-mail di supporto",
   madeIn: "Fatto in Brasile",
   openApp: "Accedi a FIO",
+  swipePlans: "Scorri per vedere gli altri piani →",
 };
 
 const byLocale: Record<string, Copy> = { "pt-BR": pt, en, es, fr, de, it };

@@ -3,6 +3,7 @@ import { Check, Plus } from "lucide-react";
 import { ANNUAL_VISIBLE, cycles, plans, type Cycle } from "../data/plans";
 import { links } from "../data/config";
 import { useMarketingI18n } from "../i18n";
+import { landingCopy } from "../data/landing";
 
 type Audience = "solo" | "team";
 
@@ -221,6 +222,7 @@ export function Pricing() {
           <p>{audience === "solo" ? local.soloText : local.teamText}</p>
         </div>
 
+        <p className="swipe-hint">{landingCopy(locale).swipePlans}</p>
         <div className={`plans-grid ${audience}`}>
           {visiblePlans.map((plan) => (
             <article

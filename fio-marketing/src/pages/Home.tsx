@@ -4,6 +4,7 @@ import { ProductPreview, ShopPreview } from "../components/ProductPreview";
 import { Pricing } from "../components/Pricing";
 import { Faq } from "../components/Faq";
 import { Features, Safety, TrustRow } from "../components/Sections";
+import { StickyCta } from "../components/StickyCta";
 import { useMarketingI18n } from "../i18n";
 
 export function Home() {
@@ -114,6 +115,7 @@ export function Home() {
           </a>
         </div>
       </section>
+      <StickyCta />
     </main>
   );
 }

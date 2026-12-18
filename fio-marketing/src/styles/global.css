@@ -1423,3 +1423,80 @@ summary::-webkit-details-marker {
   .product-section { padding-block: 112px; }
 }
 .footer .footer-contact .language-select { margin-left: 0; }
+
+/* ===== Celular: limpo, direto e com pouca rolagem ===== */
+.swipe-hint, .sticky-cta { display: none; }
+@media (max-width: 767px) {
+  body { padding-bottom: 84px; }
+  .sticky-cta { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); background: linear-gradient(180deg, rgba(13,13,14,0), rgba(13,13,14,.92) 35%); }
+  .sticky-cta .button { width: 100%; min-height: 52px; font-size: 16px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,.45); }
+
+  h2, .section-intro h2, .product-copy h2, .how-section .section-heading h2, .final-cta h2 { font-size: 28px; letter-spacing: -1px; }
+  .section-intro p { font-size: 14.5px; margin-top: 10px; }
+
+  /* Topo */
+  .hero { padding-block: 28px 36px; gap: 26px; }
+  .hero h1 { font-size: 34px; letter-spacing: -1.4px; }
+  .hero-copy > .eyebrow { margin-bottom: 12px; }
+  .hero-copy > p { font-size: 15px; margin-top: 14px; }
+  .hero-actions { margin-top: 20px; gap: 14px; }
+  .hero-actions .button { flex: 1; }
+  .hero-actions .text-link { display: none; }
+  .hero-note { text-align: center; }
+  .trust-row { margin-top: 16px; padding-top: 14px; gap: 8px 14px; justify-content: center; }
+  .trust-row li { font-size: 12px; }
+  .hero-product figcaption { display: none; }
+
+  /* Produto: so o essencial (o topo ja mostra o app) */
+  .product-section { padding-block: 40px; }
+  .booking-preview, .audience { display: none; }
+  .product-benefits { margin-top: 18px; }
+
+  /* Recursos em 2 colunas compactas */
+  .features-section { padding-block: 40px; }
+  .feature-grid { grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 24px; }
+  .feature-card { padding: 16px 14px; border-radius: 14px; }
+  .feature-icon { width: 36px; height: 36px; border-radius: 10px; margin-bottom: 12px; }
+  .feature-card h3 { font-size: 15px; letter-spacing: -0.2px; }
+  .feature-card p { font-size: 12.5px; line-height: 1.45; margin-top: 6px; }
+
+  /* Passos em linha, sem caixas */
+  .how-section { padding-block: 8px 40px; }
+  .steps { margin-top: 20px; gap: 0; }
+  .steps li { padding: 14px 0; border: 0; border-top: 1px solid var(--line); border-radius: 0; background: none; }
+  .steps h3 { font-size: 16px; }
+  .steps p { font-size: 13px; margin-top: 2px; }
+
+  /* Planos: arrasta para o lado */
+  .pricing-section { padding-block: 40px; }
+  .audience-plan-note { display: none; }
+  .swipe-hint { display: block; margin: 18px 0 0; font-size: 12.5px; color: #6b6b70; }
+  .plans-grid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; margin: 12px -20px 0; padding: 6px 20px 18px; scrollbar-width: none; }
+  .plans-grid::-webkit-scrollbar { display: none; }
+  .plans-grid > .plan { flex: 0 0 82%; scroll-snap-align: center; padding: 20px; }
+  .pricing-note p { font-size: 12.5px; }
+
+  /* Confianca: 2x2 compacto */
+  .safety-section { padding-block: 40px; }
+  .safety-section .section-intro p { display: none; }
+  .safety-grid { grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 22px; }
+  .safety-grid li { flex-direction: column; gap: 10px; padding: 16px 14px; border-radius: 14px; }
+  .safety-grid h3 { font-size: 14.5px; }
+  .safety-grid p { font-size: 12.5px; line-height: 1.45; margin-top: 4px; }
+
+  /* Duvidas e fim */
+  .faq-section { padding-block: 40px; }
+  .final-cta { display: none; }
+
+  /* Rodape compacto */
+  .footer { padding: 36px 0 20px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 26px 16px; }
+  .footer-brand, .footer-contact { grid-column: 1 / -1; }
+  .footer-brand .button { display: none; }
+  .footer-grid nav a, .footer-contact a { min-height: 34px; font-size: 13.5px; }
+  .footer-bottom { margin-top: 26px; flex-direction: column; }
+}
+@media (max-width: 767px) {
+  .plans-grid, .plans-grid.solo, .plans-grid.team { display: flex; width: auto; max-width: none; margin: 12px -20px 0; padding: 6px 20px 18px; scroll-padding-inline: 20px; }
+  .plans-grid > .plan { scroll-snap-align: start; }
+}
