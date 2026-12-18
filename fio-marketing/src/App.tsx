@@ -41,7 +41,7 @@ export function App() {
       <a href="#conteudo" className="skip-link">
         {t("skip")}
       </a>
-      <Header />
+      <Header intro={path === "/"} />
       {path === "/" ? <Home /> : <Information page={path} />}
       <Footer />
     </>

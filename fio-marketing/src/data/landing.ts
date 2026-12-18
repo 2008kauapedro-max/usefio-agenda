@@ -26,6 +26,12 @@ type Copy = {
   madeIn: string;
   openApp: string;
   swipePlans: string;
+  moreInfo: string;
+  scrollDown: string;
+  menuNavigate: string;
+  menuAccount: string;
+  menuInfo: string;
+  closeMenu: string;
 };
 
 const pt: Copy = {
@@ -64,6 +70,12 @@ const pt: Copy = {
   madeIn: "Feito no Brasil",
   openApp: "Acessar o FIO",
   swipePlans: "Arraste para o lado para ver os outros planos →",
+  moreInfo: "Mais informações",
+  scrollDown: "Arraste para baixo",
+  menuNavigate: "Navegar",
+  menuAccount: "Sua conta",
+  menuInfo: "Informações",
+  closeMenu: "Fechar menu",
 };
 
 const en: Copy = {
@@ -102,6 +114,12 @@ const en: Copy = {
   madeIn: "Made in Brazil",
   openApp: "Open FIO",
   swipePlans: "Swipe to see the other plans →",
+  moreInfo: "More information",
+  scrollDown: "Swipe down",
+  menuNavigate: "Browse",
+  menuAccount: "Your account",
+  menuInfo: "Information",
+  closeMenu: "Close menu",
 };
 
 const es: Copy = {
@@ -140,6 +158,12 @@ const es: Copy = {
   madeIn: "Hecho en Brasil",
   openApp: "Entrar a FIO",
   swipePlans: "Desliza para ver los otros planes →",
+  moreInfo: "Más información",
+  scrollDown: "Desliza hacia abajo",
+  menuNavigate: "Navegar",
+  menuAccount: "Tu cuenta",
+  menuInfo: "Información",
+  closeMenu: "Cerrar menú",
 };
 
 const fr: Copy = {
@@ -178,6 +202,12 @@ const fr: Copy = {
   madeIn: "Fait au Brésil",
   openApp: "Accéder à FIO",
   swipePlans: "Faites glisser pour voir les autres offres →",
+  moreInfo: "Plus d’informations",
+  scrollDown: "Faites défiler",
+  menuNavigate: "Naviguer",
+  menuAccount: "Votre compte",
+  menuInfo: "Informations",
+  closeMenu: "Fermer le menu",
 };
 
 const de: Copy = {
@@ -216,6 +246,12 @@ const de: Copy = {
   madeIn: "Made in Brazil",
   openApp: "FIO öffnen",
   swipePlans: "Wische, um die anderen Tarife zu sehen →",
+  moreInfo: "Mehr Infos",
+  scrollDown: "Nach unten wischen",
+  menuNavigate: "Entdecken",
+  menuAccount: "Dein Konto",
+  menuInfo: "Informationen",
+  closeMenu: "Menü schließen",
 };
 
 const it: Copy = {
@@ -254,6 +290,12 @@ const it: Copy = {
   madeIn: "Fatto in Brasile",
   openApp: "Accedi a FIO",
   swipePlans: "Scorri per vedere gli altri piani →",
+  moreInfo: "Più informazioni",
+  scrollDown: "Scorri in basso",
+  menuNavigate: "Esplora",
+  menuAccount: "Il tuo account",
+  menuInfo: "Informazioni",
+  closeMenu: "Chiudi menu",
 };
 
 const byLocale: Record<string, Copy> = { "pt-BR": pt, en, es, fr, de, it };

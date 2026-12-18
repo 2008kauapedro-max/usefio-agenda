@@ -5,12 +5,14 @@ import { Pricing } from "../components/Pricing";
 import { Faq } from "../components/Faq";
 import { Features, Safety, TrustRow } from "../components/Sections";
 import { StickyCta } from "../components/StickyCta";
+import { IntroStage } from "../components/Header";
 import { useMarketingI18n } from "../i18n";
 
 export function Home() {
   const { t } = useMarketingI18n();
   return (
     <main id="conteudo">
+      <IntroStage />
       <section className="hero container" aria-labelledby="hero-title">
         <div className="hero-copy">
           <span className="eyebrow">
@@ -23,7 +25,7 @@ export function Home() {
             <span>{t("heroEnd")}</span>
           </h1>
           <p>{t("heroDescription")}</p>
-          <div className="hero-actions">
+          <div className="hero-actions" id="hero-cta">
             <a className="button" href={links.signup}>
               {t("start")}
               <ArrowUpRight size={18} />
