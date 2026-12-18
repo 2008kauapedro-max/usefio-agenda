@@ -1327,3 +1327,99 @@ summary::-webkit-details-marker {
     max-width: none;
   }
 }
+
+/* ===== Visual 2026: mais respiro, mais autoridade ===== */
+:root { --muted: #a3a3a8; --line: #232326; --soft: #151517; }
+.section-intro { max-width: 720px; }
+.section-intro h2 { margin-top: 14px; font-size: clamp(30px, 5.2vw, 48px); letter-spacing: -1.8px; }
+.section-intro p { margin-top: 16px; font-size: 16px; max-width: 560px; }
+.eyebrow { font-size: 11px; letter-spacing: 2px; }
+
+/* Hero */
+.hero { padding-block: 56px 64px; }
+.hero h1 { font-size: clamp(40px, 10vw, 54px); letter-spacing: -2.2px; line-height: 1.02; }
+.hero-copy > p { font-size: 17px; max-width: 480px; margin-top: 22px; }
+.hero-actions { margin-top: 30px; }
+.hero-actions .button { min-height: 52px; padding-inline: 24px; font-size: 15px; border-radius: 10px; }
+.trust-row { display: flex; flex-wrap: wrap; gap: 10px 18px; margin-top: 26px; padding-top: 22px; border-top: 1px solid var(--line); max-width: 520px; }
+.trust-row li { display: inline-flex; align-items: center; gap: 7px; font-size: 13px; color: #cfcfd3; }
+.trust-row svg { color: #f2f2f0; }
+.button { border-radius: 10px; }
+.button.small { border-radius: 8px; }
+
+/* Produto (secao clara) */
+.product-section { padding-block: 72px; }
+.product-copy h2 { font-size: clamp(32px, 5.6vw, 50px); letter-spacing: -2px; }
+.product-copy > p { font-size: 16px; }
+.product-benefits li { font-size: 15px; }
+.booking-preview { border-radius: 18px; }
+.audience { margin-top: 12px; }
+
+/* Recursos */
+.features-section { padding-block: 80px; background: #0b0b0c; border-bottom: 1px solid var(--line); }
+.feature-grid { display: grid; gap: 14px; margin-top: 44px; }
+.feature-card { padding: 26px 24px; border: 1px solid var(--line); border-radius: 18px; background: linear-gradient(180deg, #141416, #0f0f10); transition: border-color .2s, transform .2s; }
+.feature-card:hover { border-color: #3a3a3e; transform: translateY(-2px); }
+.feature-icon { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: #f1f1ef; color: #0d0d0e; margin-bottom: 20px; }
+.feature-card h3 { font-size: 19px; letter-spacing: -0.4px; }
+.feature-card p { margin-top: 8px; font-size: 14.5px; }
+
+/* Como funciona */
+.how-band { background: #0b0b0c; }
+.how-section { padding-block: 72px 80px; }
+.how-section .section-heading h2 { font-size: clamp(30px, 5.2vw, 46px); }
+.steps { margin-top: 40px; }
+.steps li { padding: 24px; border: 1px solid var(--line); border-radius: 16px; background: var(--soft); }
+.steps li > span { font-size: 13px; font-weight: 600; color: #f1f1ef; }
+
+/* Planos */
+.pricing-section { padding-block: 24px; }
+.plan { border-radius: 18px; }
+
+/* Confianca */
+.safety-section { padding-block: 80px; background: #f4f4f2; color: #111113; }
+.safety-section p { color: #5d5d63; }
+.safety-section .eyebrow { color: #6b6b70; }
+.safety-grid { display: grid; gap: 14px; margin-top: 40px; }
+.safety-grid li { display: flex; gap: 16px; align-items: flex-start; padding: 24px; border-radius: 16px; background: #fff; border: 1px solid #e2e2de; box-shadow: 0 10px 30px rgba(0,0,0,.04); }
+.safety-grid li > svg { flex: none; margin-top: 2px; }
+.safety-grid h3 { font-size: 17px; letter-spacing: -0.3px; }
+.safety-grid p { margin-top: 6px; font-size: 14.5px; }
+
+/* FAQ e chamada final */
+.faq-section { padding-block: 80px; }
+.final-cta { padding-block: 64px; background: radial-gradient(120% 140% at 0% 0%, #1c1c1f 0%, #0d0d0e 60%); }
+.final-cta h2 { font-size: clamp(30px, 5vw, 46px); }
+.final-cta .button { min-height: 52px; padding-inline: 26px; }
+
+/* Rodape completo */
+.footer { padding: 56px 0 28px; background: #09090a; border-top: 1px solid var(--line); }
+.footer-grid { display: grid; gap: 34px; }
+.footer-brand p { margin-top: 14px; max-width: 300px; font-size: 14px; }
+.footer-brand .button { margin-top: 20px; }
+.footer-grid nav, .footer-contact { display: flex; flex-direction: column; gap: 2px; }
+.footer-grid strong { font-size: 12px; letter-spacing: 1.6px; text-transform: uppercase; color: #f1f1ef; margin-bottom: 8px; font-weight: 600; }
+.footer-grid nav a, .footer-contact a { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; font-size: 14px; color: #b4b4b9; }
+.footer-grid nav a:hover, .footer-contact a:hover { color: #fff; }
+.footer-label { font-size: 12px; color: #8a8a90; }
+.footer-contact .language-select { margin-top: 14px; max-width: 200px; font-size: 13px; }
+.footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; margin-top: 44px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 12px; color: #8f8f95; }
+
+/* Contato */
+.contact-email { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 22px; padding: 14px 18px; border: 1px solid var(--line); border-radius: 12px; font-size: 17px; font-weight: 600; }
+
+@media (min-width: 768px) {
+  .feature-grid { grid-template-columns: repeat(2, 1fr); }
+  .safety-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: 1.4fr 1fr 1fr 1.2fr; }
+  .hero { padding-block: 88px 96px; }
+}
+@media (min-width: 1100px) {
+  .feature-grid { grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .safety-section .safety-inner { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 64px; align-items: start; }
+  .safety-grid { margin-top: 0; }
+  .hero h1 { font-size: 68px; letter-spacing: -2.8px; }
+  .features-section, .safety-section, .faq-section { padding-block: 112px; }
+  .product-section { padding-block: 112px; }
+}
+.footer .footer-contact .language-select { margin-left: 0; }

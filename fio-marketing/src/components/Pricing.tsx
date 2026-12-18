@@ -267,7 +267,7 @@ export function Pricing() {
               >
                 {plan.code === "FREE"
                   ? t("start")
-                  : t("choose", { plan: plan.code })}
+                  : t("choose", { plan: plan.name.replace(/^FIO /, "") })}
               </a>
 
               <details className="plan-details">

@@ -1,51 +1,49 @@
-import { links } from "../data/config";
+import { useEffect } from "react";
+import { Mail } from "lucide-react";
+import { appLink, links } from "../data/config";
+import { SUPPORT_EMAIL } from "../data/landing";
+
+// Termos e privacidade completos ficam no app (um documento so, sempre atualizado).
+const LEGAL: Record<string, string> = {
+  "/termos": "/termos",
+  "/privacidade": "/privacidade",
+  "/cancelamento-e-reembolso": "/cancelamento-e-reembolso",
+  "/excluir-conta": "/excluir-conta",
+};
 
 export function Information({ page }: { page: string }) {
-  const privacy = page === "/privacidade";
-  const terms = page === "/termos";
+  const legal = LEGAL[page];
   const contact = page === "/contato";
+  useEffect(() => {
+    if (legal) window.location.replace(appLink(legal));
+  }, [legal]);
   return (
     <main className="container information-page" id="conteudo">
       <a className="text-link" href="/">
         Voltar para o FIO
       </a>
       <span className="eyebrow">FIO / INFORMAÇÕES</span>
-      <h1>
-        {privacy
-          ? "Privacidade"
-          : terms
-            ? "Termos de uso"
-            : contact
-              ? "Fale com o FIO"
-              : "Página não encontrada"}
-      </h1>
-      {privacy || terms ? (
-        <>
-          <p className="information-notice">
-            Página em preparação. O documento público completo ainda não foi
-            publicado.
-          </p>
-          <p>
-            O aplicativo contém orientações iniciais sobre{" "}
-            {privacy
-              ? "uso de dados e privacidade"
-              : "contas, agendamentos e uso responsável"}
-            . Você pode consultá-las na área de Ajuda e suporte após entrar.
-          </p>
-          <p>
-            Esta página não substitui uma política de privacidade ou os termos
-            comerciais do serviço.
-          </p>
-          <a className="button" href={links.login}>
-            Entrar no FIO
+      <h1>{legal ? "Abrindo documento…" : contact ? "Fale com o FIO" : "Página não encontrada"}</h1>
+      {legal ? (
+        <p>
+          Se não abrir sozinho,{" "}
+          <a className="text-link" href={appLink(legal)}>
+            toque aqui
           </a>
-        </>
+          .
+        </p>
       ) : contact ? (
         <>
-          <p>O canal público de contato será divulgado aqui em breve.</p>
           <p>
-            Já usa o FIO? Acesse o formulário de suporte na área de Ajuda e
-            suporte do seu painel.
+            Fale com uma pessoa do time do FIO pelo e-mail abaixo.
+          </p>
+          <a className="contact-email" href={`mailto:${SUPPORT_EMAIL}`}>
+            <Mail size={18} />
+            {SUPPORT_EMAIL}
+          </a>
+          <p>
+            Já usa o FIO? Você também pode abrir um chamado em Ajuda e suporte,
+            dentro do painel. Nunca envie senhas ou dados de cartão.
           </p>
           <a className="button" href={links.login}>
             Acessar meu painel

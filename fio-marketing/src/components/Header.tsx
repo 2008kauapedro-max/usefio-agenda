@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { links } from "../data/config";
 import { useMarketingI18n } from "../i18n";
+import { landingCopy } from "../data/landing";
 
 export function Logo() {
   const { t } = useMarketingI18n();
@@ -12,7 +13,7 @@ export function Logo() {
   );
 }
 export function Header() {
-  const { t } = useMarketingI18n();
+  const { t, locale } = useMarketingI18n();
   const [open, setOpen] = useState(false);
   const trigger = useRef<HTMLButtonElement>(null);
   const header = useRef<HTMLElement>(null);
@@ -56,7 +57,7 @@ export function Header() {
         >
           <div className="nav-sections">
             <a href="/#produto">{t("product")}</a>
-
+            <a href="/#recursos">{landingCopy(locale).features_link}</a>
             <a href="/#planos">{t("plans")}</a>
             <a href="/#duvidas">{t("faq")}</a>
           </div>

@@ -3,6 +3,7 @@ import { links } from "../data/config";
 import { ProductPreview, ShopPreview } from "../components/ProductPreview";
 import { Pricing } from "../components/Pricing";
 import { Faq } from "../components/Faq";
+import { Features, Safety, TrustRow } from "../components/Sections";
 import { useMarketingI18n } from "../i18n";
 
 export function Home() {
@@ -31,6 +32,7 @@ export function Home() {
             </a>
           </div>
           <span className="hero-note">{t("freeNote")}</span>
+          <TrustRow />
         </div>
         <ProductPreview />
       </section>
@@ -74,7 +76,9 @@ export function Home() {
           </div>
         </div>
       </section>
-      <section className="section container how-section" id="como-funciona">
+      <Features />
+      <section className="how-band">
+      <div className="section container how-section" id="como-funciona">
         <div className="section-heading">
           <span className="eyebrow">{t("howEyebrow")}</span>
           <h2>{t("howTitle")}</h2>
@@ -96,8 +100,10 @@ export function Home() {
             </li>
           ))}
         </ol>
+      </div>
       </section>
       <Pricing />
+      <Safety />
       <Faq />
       <section className="final-cta">
         <div className="container">

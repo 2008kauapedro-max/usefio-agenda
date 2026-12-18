@@ -4,6 +4,7 @@ import { Header } from "./components/Header";
 import { Footer } from "./components/Footer";
 import { Home } from "./pages/Home";
 import { Information } from "./pages/Information";
+import { SITE_URL } from "./data/config";
 
 export function App() {
   const { t } = useMarketingI18n();
@@ -14,6 +15,8 @@ export function App() {
       "/termos": "Termos de uso",
       "/privacidade": "Privacidade",
       "/contato": "Contato",
+      "/cancelamento-e-reembolso": "Cancelamento e reembolso",
+      "/excluir-conta": "Excluir conta",
     };
     document.title = `${titles[path] || "Página não encontrada"} — FIO`;
     document
@@ -21,10 +24,10 @@ export function App() {
       ?.setAttribute("content", "noindex, follow");
     document
       .querySelector('link[rel="canonical"]')
-      ?.setAttribute("href", `https://usefio.com.br${path}`);
+      ?.setAttribute("href", `${SITE_URL}${path}`);
     document
       .querySelector('meta[property="og:url"]')
-      ?.setAttribute("content", `https://usefio.com.br${path}`);
+      ?.setAttribute("content", `${SITE_URL}${path}`);
     document
       .querySelector('meta[property="og:title"]')
       ?.setAttribute("content", document.title);
